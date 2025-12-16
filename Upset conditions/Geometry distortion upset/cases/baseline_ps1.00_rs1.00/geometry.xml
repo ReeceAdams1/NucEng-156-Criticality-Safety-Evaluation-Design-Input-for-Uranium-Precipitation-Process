@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<geometry>
+  <cell id="1" name="solution" material="1" region="-1 3 -4" universe="1"/>
+  <cell id="2" name="tank_wall" material="2" region="1 -2 3 -4" universe="1"/>
+  <cell id="3" name="outside_medium" material="3" region="5 -6 7 -8 3 -4 2" universe="1"/>
+  <cell id="4" name="root_lattice_cell" fill="2" region="9 -10 11 -12 13 -14" universe="3"/>
+  <lattice id="2" name="tank_array">
+    <pitch>50.0 50.0</pitch>
+    <dimension>2 2</dimension>
+    <lower_left>-50.0 -50.0</lower_left>
+    <universes>
+1 1 
+1 1 </universes>
+  </lattice>
+  <surface id="1" type="z-cylinder" coeffs="0.0 0.0 10.0"/>
+  <surface id="2" type="z-cylinder" coeffs="0.0 0.0 10.3"/>
+  <surface id="3" type="z-plane" coeffs="0.0"/>
+  <surface id="4" type="z-plane" coeffs="28.6478897565"/>
+  <surface id="5" type="x-plane" boundary="vacuum" coeffs="-25.0"/>
+  <surface id="6" type="x-plane" boundary="vacuum" coeffs="25.0"/>
+  <surface id="7" type="y-plane" boundary="vacuum" coeffs="-25.0"/>
+  <surface id="8" type="y-plane" boundary="vacuum" coeffs="25.0"/>
+  <surface id="9" type="x-plane" boundary="vacuum" coeffs="-50.0"/>
+  <surface id="10" type="x-plane" boundary="vacuum" coeffs="50.0"/>
+  <surface id="11" type="y-plane" boundary="vacuum" coeffs="-50.0"/>
+  <surface id="12" type="y-plane" boundary="vacuum" coeffs="50.0"/>
+  <surface id="13" type="z-plane" boundary="vacuum" coeffs="0.0"/>
+  <surface id="14" type="z-plane" boundary="vacuum" coeffs="28.6478897565"/>
+</geometry>

@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<geometry>
+  <cell id="40" name="spill_mix" material="24" region="178 -179 180 -181 182 -202" universe="8"/>
+  <cell id="41" name="bath_fluid" material="23" region="178 -179 180 -181 182 -183 (-178 | 179 | -180 | 181 | -182 | 202)" universe="8"/>
+  <cell id="42" name="steel_walls" material="22" region="184 -185 186 -187 188 -189 (-178 | 179 | -180 | 181 | -182 | 183)" universe="8"/>
+  <cell id="43" name="water_reflector" material="23" region="190 -191 192 -193 194 -195 (-184 | 185 | -186 | 187 | -188 | 189)" universe="8"/>
+  <cell id="44" name="outside" material="void" region="196 -197 198 -199 200 -201 (-190 | 191 | -192 | 193 | -194 | 195)" universe="8"/>
+  <surface id="178" type="x-plane" coeffs="0.0"/>
+  <surface id="179" type="x-plane" coeffs="60.96"/>
+  <surface id="180" type="y-plane" coeffs="0.0"/>
+  <surface id="181" type="y-plane" coeffs="30.48"/>
+  <surface id="182" type="z-plane" coeffs="0.0"/>
+  <surface id="183" type="z-plane" coeffs="30.48"/>
+  <surface id="184" type="x-plane" coeffs="-0.3175"/>
+  <surface id="185" type="x-plane" coeffs="61.2775"/>
+  <surface id="186" type="y-plane" coeffs="-0.3175"/>
+  <surface id="187" type="y-plane" coeffs="30.7975"/>
+  <surface id="188" type="z-plane" coeffs="-0.3175"/>
+  <surface id="189" type="z-plane" coeffs="30.7975"/>
+  <surface id="190" type="x-plane" coeffs="-2.8575"/>
+  <surface id="191" type="x-plane" coeffs="63.8175"/>
+  <surface id="192" type="y-plane" coeffs="-2.8575"/>
+  <surface id="193" type="y-plane" coeffs="33.3375"/>
+  <surface id="194" type="z-plane" coeffs="-2.8575"/>
+  <surface id="195" type="z-plane" coeffs="33.3375"/>
+  <surface id="196" type="x-plane" boundary="vacuum" coeffs="-4.8575"/>
+  <surface id="197" type="x-plane" boundary="vacuum" coeffs="65.8175"/>
+  <surface id="198" type="y-plane" boundary="vacuum" coeffs="-4.8575"/>
+  <surface id="199" type="y-plane" boundary="vacuum" coeffs="35.3375"/>
+  <surface id="200" type="z-plane" boundary="vacuum" coeffs="-4.8575"/>
+  <surface id="201" type="z-plane" boundary="vacuum" coeffs="35.3375"/>
+  <surface id="202" type="z-plane" coeffs="4.843759687519375"/>
+</geometry>

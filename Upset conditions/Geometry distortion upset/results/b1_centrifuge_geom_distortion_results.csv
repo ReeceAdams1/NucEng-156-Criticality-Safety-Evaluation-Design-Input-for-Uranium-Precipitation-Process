@@ -1,0 +1,3 @@
+case_id,length_in,housing_od_in,bowl_id_in,core_od_in,u_mass_kg,keff,sd,keff_plus_2sd,statepoint
+nominal,15.0,7.5,4.0,1.0,0.985,0.45909213157249956,0.0004843304049803262,0.4600607923824602,statepoint.200.h5
+bounding_tol_maxreact,15.125,7.5,4.125,0.875,0.985,0.4782334840604863,0.0004884595253572766,0.4792104031112009,statepoint.200.h5

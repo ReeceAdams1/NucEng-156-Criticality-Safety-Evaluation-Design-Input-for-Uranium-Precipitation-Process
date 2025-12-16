@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<settings>
+  <run_mode>eigenvalue</run_mode>
+  <particles>20000</particles>
+  <batches>200</batches>
+  <inactive>50</inactive>
+  <source type="independent" strength="1.0" particle="neutron">
+    <space type="fission">
+      <parameters>-18.90525 -18.90525 6.762347049617081 -11.094750000000001 -11.094750000000001 60.861123446553734</parameters>
+    </space>
+  </source>
+</settings>

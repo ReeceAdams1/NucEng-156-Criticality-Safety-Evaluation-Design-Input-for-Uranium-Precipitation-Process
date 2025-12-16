@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<geometry>
+  <cell id="31" name="mix" material="21" region="-93 91 -92 85 -86 87 -88" universe="7"/>
+  <cell id="32" name="steel" material="19" region="93 -94 91 -92 85 -86 87 -88" universe="7"/>
+  <cell id="33" name="water_reflector" material="20" region="-95 96 -97 85 -86 87 -88 (94 | -91 | 92)" universe="7"/>
+  <cell id="34" name="ground_water" material="20" region="98 -91 85 -86 87 -88" universe="7"/>
+  <cell id="35" name="outside" material="void" region="85 -86 87 -88 89 -90 (93 | -91 | 92 | -85 | 86 | -87 | 88) (-93 | 94 | -91 | 92 | -85 | 86 | -87 | 88) (95 | -96 | 97 | -85 | 86 | -87 | 88 | (-94 91 -92)) (-98 | 91 | -85 | 86 | -87 | 88)" universe="7"/>
+  <surface id="85" type="x-plane" boundary="periodic" coeffs="-50.0" periodic_surface_id="86"/>
+  <surface id="86" type="x-plane" boundary="periodic" coeffs="50.0" periodic_surface_id="85"/>
+  <surface id="87" type="y-plane" boundary="periodic" coeffs="-50.0" periodic_surface_id="88"/>
+  <surface id="88" type="y-plane" boundary="periodic" coeffs="50.0" periodic_surface_id="87"/>
+  <surface id="89" type="z-plane" boundary="vacuum" coeffs="-52.54"/>
+  <surface id="90" type="z-plane" boundary="vacuum" coeffs="81.18788975654115"/>
+  <surface id="91" type="z-plane" coeffs="0.0"/>
+  <surface id="92" type="z-plane" coeffs="28.64788975654116"/>
+  <surface id="93" type="z-cylinder" coeffs="0.0 0.0 10.0"/>
+  <surface id="94" type="z-cylinder" coeffs="0.0 0.0 12.54"/>
+  <surface id="95" type="z-cylinder" coeffs="0.0 0.0 15.079999999999998"/>
+  <surface id="96" type="z-plane" coeffs="-2.54"/>
+  <surface id="97" type="z-plane" coeffs="31.18788975654116"/>
+  <surface id="98" type="z-plane" coeffs="-2.54"/>
+</geometry>

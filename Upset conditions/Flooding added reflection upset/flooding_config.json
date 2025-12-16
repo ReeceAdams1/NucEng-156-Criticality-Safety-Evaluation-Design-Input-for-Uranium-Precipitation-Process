@@ -1,0 +1,28 @@
+{
+  "description": "4.2.3 Flooding / Added reflection sensitivity sweep (tank)",
+  "acceptance_keff_plus_2sd": 0.97,
+
+  "geometry": {
+    "inner_diameter_cm": 20.0,
+    "fill_height_cm": 28.65,
+    "wall_thickness_in": 1.0,
+
+    "boundary": "vacuum"
+  },
+
+  "baseline_solution": {
+    "volume_L_reference": 9.0,
+    "u_mass_kg": 2.7,
+    "enrichment_u235": 0.90,
+    "total_density_g_cm3": 1.0,
+    "temperature_K": 294.0
+  },
+
+  "reflector_sweep_water_in": [1.0, 2.0, 4.0, 8.0, 12.0],
+
+  "run": {
+    "particles": 20000,
+    "batches": 200,
+    "inactive": 50
+  }
+}

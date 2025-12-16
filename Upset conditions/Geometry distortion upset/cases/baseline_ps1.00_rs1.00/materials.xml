@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<materials>
+  <material id="1" name="solution_TODO">
+    <density value="1.0" units="g/cm3"/>
+    <nuclide name="H1" ao="2.0"/>
+    <nuclide name="O16" ao="1.0"/>
+  </material>
+  <material id="2" name="tank_wall_TODO">
+    <density value="7.8" units="g/cm3"/>
+    <nuclide name="Fe54" ao="0.05845"/>
+    <nuclide name="Fe56" ao="0.91754"/>
+    <nuclide name="Fe57" ao="0.02119"/>
+    <nuclide name="Fe58" ao="0.00282"/>
+  </material>
+  <material id="3" name="outside_TODO">
+    <density value="1.0" units="g/cm3"/>
+    <nuclide name="H1" ao="2.0"/>
+    <nuclide name="O16" ao="1.0"/>
+  </material>
+</materials>

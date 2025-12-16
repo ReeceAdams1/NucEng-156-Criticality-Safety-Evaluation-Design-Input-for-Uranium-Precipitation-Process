@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<geometry>
+  <cell id="1" name="solution" material="1" region="-3 1 -2" universe="1"/>
+  <cell id="2" name="steel_wall" material="2" region="3 -4 1 -2" universe="1"/>
+  <cell id="3" name="flood_water" material="3" region="-7 5 -6 (4 | -1 | 2)" universe="1"/>
+  <surface id="1" type="z-plane" coeffs="0.0"/>
+  <surface id="2" type="z-plane" coeffs="28.65"/>
+  <surface id="3" type="z-cylinder" coeffs="0.0 0.0 10.0"/>
+  <surface id="4" type="z-cylinder" coeffs="0.0 0.0 12.54"/>
+  <surface id="5" type="z-plane" boundary="vacuum" coeffs="-2.54"/>
+  <surface id="6" type="z-plane" boundary="vacuum" coeffs="31.189999999999998"/>
+  <surface id="7" type="z-cylinder" boundary="vacuum" coeffs="0.0 0.0 15.079999999999998"/>
+</geometry>

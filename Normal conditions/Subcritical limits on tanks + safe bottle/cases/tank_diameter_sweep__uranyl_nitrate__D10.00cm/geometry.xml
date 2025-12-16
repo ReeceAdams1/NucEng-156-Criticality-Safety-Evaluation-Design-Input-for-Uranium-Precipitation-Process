@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<geometry>
+  <cell id="1" name="solution" material="3" region="-1 4 -5" universe="1"/>
+  <cell id="2" name="steel_wall" material="2" region="1 -2 4 -5" universe="1"/>
+  <cell id="3" name="steel_bottom" material="2" region="-2 6 -4" universe="1"/>
+  <cell id="4" name="steel_top" material="2" region="-2 5 -7" universe="1"/>
+  <cell id="5" name="water_reflector" material="1" region="-3 8 -9 (2 | -6 | 7)" universe="1"/>
+  <cell id="6" name="outside_void" material="void" region="10 -11 12 -13 (3 | -8 | 9)" universe="1"/>
+  <surface id="1" type="z-cylinder" coeffs="0.0 0.0 5.0"/>
+  <surface id="2" type="z-cylinder" coeffs="0.0 0.0 5.3"/>
+  <surface id="3" type="z-cylinder" coeffs="0.0 0.0 7.84"/>
+  <surface id="4" type="z-plane" coeffs="0.0"/>
+  <surface id="5" type="z-plane" coeffs="114.59155902616465"/>
+  <surface id="6" type="z-plane" coeffs="-0.3"/>
+  <surface id="7" type="z-plane" coeffs="114.89155902616464"/>
+  <surface id="8" type="z-plane" coeffs="-2.84"/>
+  <surface id="9" type="z-plane" coeffs="117.43155902616465"/>
+  <surface id="10" type="x-plane" boundary="vacuum" coeffs="-9.84"/>
+  <surface id="11" type="x-plane" boundary="vacuum" coeffs="9.84"/>
+  <surface id="12" type="y-plane" boundary="vacuum" coeffs="-9.84"/>
+  <surface id="13" type="y-plane" boundary="vacuum" coeffs="9.84"/>
+</geometry>

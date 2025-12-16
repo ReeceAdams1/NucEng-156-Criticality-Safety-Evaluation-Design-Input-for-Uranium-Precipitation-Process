@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<geometry>
+  <cell id="13" name="solution" material="13" region="-31 34 -35" universe="5"/>
+  <cell id="14" name="steel_wall" material="14" region="31 -32 34 -35" universe="5"/>
+  <cell id="15" name="water_reflector" material="15" region="-33 29 -30 (32 | -34 | 35)" universe="5"/>
+  <surface id="29" type="z-plane" boundary="vacuum" coeffs="-2.54"/>
+  <surface id="30" type="z-plane" boundary="vacuum" coeffs="31.189999999999998"/>
+  <surface id="31" type="z-cylinder" coeffs="0.0 0.0 10.0"/>
+  <surface id="32" type="z-cylinder" coeffs="0.0 0.0 12.54"/>
+  <surface id="33" type="z-cylinder" boundary="vacuum" coeffs="0.0 0.0 15.079999999999998"/>
+  <surface id="34" type="z-plane" coeffs="0.0"/>
+  <surface id="35" type="z-plane" coeffs="28.65"/>
+</geometry>

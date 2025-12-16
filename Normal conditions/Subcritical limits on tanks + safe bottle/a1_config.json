@@ -1,0 +1,35 @@
+{
+  "volume_liters": 9.0,
+  "u_mass_kg": 2.7,
+  "enrichment_u235": 0.90,
+
+  "reflector_thickness_cm": 2.54,
+  "steel_wall_thickness_cm": 0.30,
+  "steel_endcap_thickness_cm": 0.30,
+
+  "tank_diameters_cm": [10, 12, 14, 16, 18, 20, 22, 24, 26, 28, 30, 34, 38, 42, 46, 50],
+
+    "safe_bottle": {
+    "length_in": 36.0,
+    "outer_diameter_in": 5.5,
+    "inner_diameter_in": 5.0,
+    "tolerance_in": 0.125
+    },
+
+
+  "solutions": [
+        {
+        "name": "uranyl_nitrate",
+        "mixture_total_density_g_cm3": 1.30,
+        "treat_non_u_as_water": true
+        }
+    ],
+
+
+  "settings": {
+    "batches": 200,
+    "inactive": 50,
+    "particles": 20000,
+    "threads": 0
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "description": "B1 Geometry distortion upset sweep (Section 4.2)",
+  "cases": [
+    {
+      "case_id": "baseline_ps1.00_rs1.00",
+      "array_n": 2,
+      "pitch_cm": 50.0,
+      "pitch_scale": 1.0,
+      "inner_diameter_cm": 20.0,
+      "outer_diameter_cm": 20.6,
+      "fill_height_cm": 28.6478897565,
+      "radius_scale": 1.0,
+      "conserve_volume": true,
+      "boundary": "vacuum"
+    },
+    {
+      "case_id": "ps0.95_rs1.05",
+      "array_n": 2,
+      "pitch_cm": 50.0,
+      "pitch_scale": 0.95,
+      "inner_diameter_cm": 20.0,
+      "outer_diameter_cm": 20.6,
+      "fill_height_cm": 28.6478897565,
+      "radius_scale": 1.05,
+      "conserve_volume": true,
+      "boundary": "vacuum"
+    }
+  ]
+}

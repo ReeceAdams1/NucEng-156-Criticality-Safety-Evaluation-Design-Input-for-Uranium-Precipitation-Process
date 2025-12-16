@@ -1,0 +1,56 @@
+{
+  "reflector_thickness_in": 1.0,
+  "steel_density_g_cm3": 8.0,
+
+  "steel_endcap_thickness_in": 0.125,
+
+  "u_mass_batch_kg": 2.7,
+  "volume_batch_L": 9.0,
+  "enrichment_u235": 0.90,
+
+  "solution_total_density_g_cm3": 1.30,
+
+  "tolerance_in": 0.125,
+  "apply_conservative_tolerance": true,
+
+  "centrifuge": {
+    "length_in": 15.0,
+    "outer_diameter_in": 7.5,
+
+    "bowl_diameter_in": 4.0,
+    "core_diameter_in": 1.0,
+
+    "fin_thickness_in": 0.25,
+    "num_fins": 4,
+
+    "cases": [
+      {
+        "name": "centrifuge_scaled_batch_conc",
+        "fill_mode": "scaled_from_batch_concentration"
+      },
+      {
+        "name": "centrifuge_full_2p7kgU_in_bowl",
+        "fill_mode": "override_u_mass",
+        "u_mass_override_kg": 2.7
+      }
+    ]
+  },
+
+  "nitric_bath": {
+    "inner_length_in": 24.0,
+    "inner_width_in": 12.0,
+    "inner_depth_in": 12.0,
+
+    "wall_thickness_in": 0.125,
+
+    "spill_volume_L": 9.0,
+    "u_mass_sweep_kg": [0.5, 1.0, 1.5, 2.0, 2.5, 2.7]
+  },
+
+  "settings": {
+    "batches": 200,
+    "inactive": 50,
+    "particles": 20000,
+    "threads": 8
+  }
+}

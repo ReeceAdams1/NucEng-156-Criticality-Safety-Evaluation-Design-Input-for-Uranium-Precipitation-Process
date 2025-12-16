@@ -1,0 +1,33 @@
+{
+  "ground_water_in": 1.0,
+  "steel_density_g_cm3": 8.0,
+
+  "u_mass_kg": 2.7,
+  "volume_L": 9.0,
+  "enrichment_u235": 0.90,
+  "solution_total_density_g_cm3": 1.30,
+
+  "array_sizes": [2, 3],
+  "room_padding_cm": 30.0,
+
+  "equipment_unit": {
+    "name": "tank_20cm_ID",
+    "inner_diameter_cm": 20.0,
+    "steel_wall_cm": 0.30,
+    "pitch_cm_list": [40, 50, 60, 75, 100, 125, 150]
+  },
+
+  "safe_bottle_unit": {
+    "name": "safe_bottle",
+    "inner_diameter_cm": 13.0175,
+    "steel_wall_cm": 1.27,
+    "pitch_cm_list": [30, 35, 40, 50, 60, 75, 100]
+  },
+
+  "settings": {
+    "batches": 200,
+    "inactive": 50,
+    "particles": 20000,
+    "threads": 8
+  }
+}

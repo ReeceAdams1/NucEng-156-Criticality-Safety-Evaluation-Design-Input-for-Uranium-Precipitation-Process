@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<geometry>
+  <cell id="261" name="mix" material="79" region="-443 445 -446" universe="131"/>
+  <cell id="262" name="steel" material="80" region="443 -444 445 -446" universe="131"/>
+  <cell id="263" name="void_outside_cylinder" material="void" region="444 445 -446" universe="131"/>
+  <cell id="265" name="outer_void_cell" material="void" universe="134"/>
+  <cell id="266" name="lattice_cell" fill="132" region="453 -454 455 -456 458 -459" universe="135"/>
+  <cell id="267" name="ground_water" material="81" region="453 -454 455 -456 457 -458" universe="135"/>
+  <cell id="268" name="above_void" material="void" region="453 -454 455 -456 459 -452" universe="135"/>
+  <cell id="269" name="below_void" material="void" region="453 -454 455 -456 451 -457" universe="135"/>
+  <cell id="270" name="side_void" material="void" region="((447 -453 449 -450) | (454 -448 449 -450) | (453 -454 449 -455) | (453 -454 456 -450)) 451 -452" universe="135"/>
+  <lattice id="132" name="safe_bottle_finite_array__safe_bottle__n3__p75_lat">
+    <pitch>75.0 75.0</pitch>
+    <outer>134</outer>
+    <dimension>3 3</dimension>
+    <lower_left>-112.5 -112.5</lower_left>
+    <universes>
+131 131 131 
+131 131 131 
+131 131 131 </universes>
+  </lattice>
+  <surface id="443" type="z-cylinder" coeffs="0.0 0.0 6.50875"/>
+  <surface id="444" type="z-cylinder" coeffs="0.0 0.0 7.7787500000000005"/>
+  <surface id="445" type="z-plane" coeffs="0.0"/>
+  <surface id="446" type="z-plane" coeffs="67.62347049617081"/>
+  <surface id="447" type="x-plane" boundary="vacuum" coeffs="-142.5"/>
+  <surface id="448" type="x-plane" boundary="vacuum" coeffs="142.5"/>
+  <surface id="449" type="y-plane" boundary="vacuum" coeffs="-142.5"/>
+  <surface id="450" type="y-plane" boundary="vacuum" coeffs="142.5"/>
+  <surface id="451" type="z-plane" boundary="vacuum" coeffs="-32.54"/>
+  <surface id="452" type="z-plane" boundary="vacuum" coeffs="97.62347049617081"/>
+  <surface id="453" type="x-plane" coeffs="-112.5"/>
+  <surface id="454" type="x-plane" coeffs="112.5"/>
+  <surface id="455" type="y-plane" coeffs="-112.5"/>
+  <surface id="456" type="y-plane" coeffs="112.5"/>
+  <surface id="457" type="z-plane" coeffs="-2.54"/>
+  <surface id="458" type="z-plane" coeffs="0.0"/>
+  <surface id="459" type="z-plane" coeffs="67.62347049617081"/>
+</geometry>

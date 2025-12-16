@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<geometry>
+  <cell id="41" name="mix" material="27" region="-121 119 -120 113 -114 115 -116" universe="9"/>
+  <cell id="42" name="steel" material="25" region="121 -122 119 -120 113 -114 115 -116" universe="9"/>
+  <cell id="43" name="water_reflector" material="26" region="-123 124 -125 113 -114 115 -116 (122 | -119 | 120)" universe="9"/>
+  <cell id="44" name="ground_water" material="26" region="126 -119 113 -114 115 -116" universe="9"/>
+  <cell id="45" name="outside" material="void" region="113 -114 115 -116 117 -118 (121 | -119 | 120 | -113 | 114 | -115 | 116) (-121 | 122 | -119 | 120 | -113 | 114 | -115 | 116) (123 | -124 | 125 | -113 | 114 | -115 | 116 | (-122 119 -120)) (-126 | 119 | -113 | 114 | -115 | 116)" universe="9"/>
+  <surface id="113" type="x-plane" boundary="periodic" coeffs="-15.0" periodic_surface_id="114"/>
+  <surface id="114" type="x-plane" boundary="periodic" coeffs="15.0" periodic_surface_id="113"/>
+  <surface id="115" type="y-plane" boundary="periodic" coeffs="-15.0" periodic_surface_id="116"/>
+  <surface id="116" type="y-plane" boundary="periodic" coeffs="15.0" periodic_surface_id="115"/>
+  <surface id="117" type="z-plane" boundary="vacuum" coeffs="-52.54"/>
+  <surface id="118" type="z-plane" boundary="vacuum" coeffs="120.16347049617082"/>
+  <surface id="119" type="z-plane" coeffs="0.0"/>
+  <surface id="120" type="z-plane" coeffs="67.62347049617081"/>
+  <surface id="121" type="z-cylinder" coeffs="0.0 0.0 6.50875"/>
+  <surface id="122" type="z-cylinder" coeffs="0.0 0.0 7.7787500000000005"/>
+  <surface id="123" type="z-cylinder" coeffs="0.0 0.0 10.318750000000001"/>
+  <surface id="124" type="z-plane" coeffs="-2.54"/>
+  <surface id="125" type="z-plane" coeffs="70.16347049617082"/>
+  <surface id="126" type="z-plane" coeffs="-2.54"/>
+</geometry>

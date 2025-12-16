@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='utf-8'?>
+<materials>
+  <material id="34" name="Water" temperature="294.0">
+    <density value="0.997" units="g/cm3"/>
+    <nuclide name="H1" ao="2.0"/>
+    <nuclide name="O16" ao="1.0"/>
+    <sab name="c_H_in_H2O"/>
+  </material>
+  <material id="35" name="SAE_304_SS" temperature="294.0">
+    <density value="8.0" units="g/cm3"/>
+    <nuclide name="C12" wo="0.039520273803427465"/>
+    <nuclide name="C13" wo="0.000479726196572539"/>
+    <nuclide name="Si28" wo="0.4593675864141838"/>
+    <nuclide name="Si29" wo="0.02415875146393198"/>
+    <nuclide name="Si30" wo="0.01647366212188421"/>
+    <nuclide name="P31" wo="0.023"/>
+    <nuclide name="S32" wo="0.014215291621241377"/>
+    <nuclide name="S33" wo="0.0001154822906631053"/>
+    <nuclide name="S34" wo="0.0006667728601314034"/>
+    <nuclide name="S36" wo="2.453227964113055e-06"/>
+    <nuclide name="Cr50" wo="0.7930004583164795"/>
+    <nuclide name="Cr52" wo="15.902878846755721"/>
+    <nuclide name="Cr53" wo="1.837981495548285"/>
+    <nuclide name="Cr54" wo="0.4661391993795167"/>
+    <nuclide name="Mn55" wo="1.0"/>
+    <nuclide name="Ni58" wo="6.215787739934565"/>
+    <nuclide name="Ni60" wo="2.4767765681787344"/>
+    <nuclide name="Ni61" wo="0.10946071538994569"/>
+    <nuclide name="Ni62" wo="0.3547210630725632"/>
+    <nuclide name="Ni64" wo="0.09325391342419197"/>
+    <nuclide name="Fe54" wo="3.9616011160378544"/>
+    <nuclide name="Fe56" wo="64.48914077519457"/>
+    <nuclide name="Fe57" wo="1.5159738635877658"/>
+    <nuclide name="Fe58" wo="0.2052842451798176"/>
+  </material>
+  <material id="36" name="tank_diameter_sweep__uranyl_nitrate__D34.00cm_solution" depletable="true">
+    <density units="sum"/>
+    <nuclide name="U235" ao="0.0006917762164254896"/>
+    <nuclide name="U238" ao="7.589314196953106e-05"/>
+    <nuclide name="H1" ao="0.06685592186188613"/>
+    <nuclide name="O16" ao="0.033427960930943065"/>
+    <sab name="c_H_in_H2O"/>
+  </material>
+</materials>

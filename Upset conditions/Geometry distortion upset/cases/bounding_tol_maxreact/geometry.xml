@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<geometry>
+  <cell id="10" name="fin_x_pos" material="4" region="21 -18 19 24 -23 14 -15" universe="2"/>
+  <cell id="11" name="fin_x_neg" material="4" region="-21 -18 19 24 -23 14 -15" universe="2"/>
+  <cell id="12" name="fin_y_pos" material="4" region="22 -18 19 26 -25 14 -15" universe="2"/>
+  <cell id="13" name="fin_y_neg" material="4" region="-22 -18 19 26 -25 14 -15" universe="2"/>
+  <cell id="14" name="core" material="4" region="-19 14 -15" universe="2"/>
+  <cell id="15" name="solution" material="6" region="-18 14 -15 (19 | -14 | 15) ((-21 | 18 | -19 | -24 | 23 | -14 | 15) (21 | 18 | -19 | -24 | 23 | -14 | 15) (-22 | 18 | -19 | -26 | 25 | -14 | 15) (22 | 18 | -19 | -26 | 25 | -14 | 15))" universe="2"/>
+  <cell id="16" name="inside_housing_water" material="5" region="-17 14 -15 (18 | -14 | 15)" universe="2"/>
+  <cell id="17" name="housing_wall" material="4" region="17 -16 14 -15" universe="2"/>
+  <cell id="18" name="water_reflector" material="5" region="-20 14 -15 (16 | -14 | 15)" universe="2"/>
+  <surface id="14" type="z-plane" boundary="vacuum" coeffs="0.0"/>
+  <surface id="15" type="z-plane" boundary="vacuum" coeffs="38.417500000000004"/>
+  <surface id="16" type="z-cylinder" coeffs="0.0 0.0 9.525"/>
+  <surface id="17" type="z-cylinder" coeffs="0.0 0.0 8.89"/>
+  <surface id="18" type="z-cylinder" coeffs="0.0 0.0 5.2387500000000005"/>
+  <surface id="19" type="z-cylinder" coeffs="0.0 0.0 1.11125"/>
+  <surface id="20" type="z-cylinder" boundary="vacuum" coeffs="0.0 0.0 12.065000000000001"/>
+  <surface id="21" type="x-plane" coeffs="0.0"/>
+  <surface id="22" type="y-plane" coeffs="0.0"/>
+  <surface id="23" type="y-plane" coeffs="0.254"/>
+  <surface id="24" type="y-plane" coeffs="-0.254"/>
+  <surface id="25" type="x-plane" coeffs="0.254"/>
+  <surface id="26" type="x-plane" coeffs="-0.254"/>
+</geometry>

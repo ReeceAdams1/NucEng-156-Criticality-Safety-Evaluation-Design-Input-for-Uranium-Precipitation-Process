@@ -1,0 +1,38 @@
+{
+  "description": "Overmass / Over-concentration upset sweep in limiting tank geometry from report",
+
+  "acceptance_keff_plus_2sd": 0.97,
+
+  "limiting_vessel": {
+    "type": "tank",
+    "inner_diameter_cm": 20.0,
+    "fill_height_cm": 28.65,
+
+    "wall_thickness_in": 1.0,
+    "water_reflector_in": 1.0,
+
+    "volume_L_reference": 9.0,
+    "boundary": "vacuum"
+  },
+
+  "material": {
+    "temperature_K": 294.0,
+    "enrichment_u235": 0.90,
+
+    "baseline_total_density_g_cm3": 1.0
+  },
+
+  "mass_sweep_kg": [2.7, 3.0, 3.5, 4.0, 4.5],
+
+  "concentration_sweep": {
+    "enabled": true,
+    "u_mass_kg_fixed": 2.7,
+    "density_multipliers": [0.90, 1.00, 1.10, 1.25]
+  },
+
+  "run": {
+    "particles": 20000,
+    "batches": 200,
+    "inactive": 50
+  }
+}
